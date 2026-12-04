@@ -20,7 +20,7 @@ const DEFAULT_MODEL =
   "nvidia/nemotron-3.5-super-vl-120b-a12b";
 
 const DEFAULT_TEMPERATURE = Number(
-  process.env.DEFAULT_TEMPERATURE || 1.0
+  process.env.DEFAULT_TEMPERATURE || 0.85
 );
 
 const DEFAULT_TOP_P = Number(
@@ -28,14 +28,14 @@ const DEFAULT_TOP_P = Number(
 );
 
 const DEFAULT_MAX_TOKENS = Number(
-  process.env.DEFAULT_MAX_TOKENS || 16384
+  process.env.DEFAULT_MAX_TOKENS || 20000
 );
 
 const ENABLE_THINKING =
   String(process.env.ENABLE_THINKING || "true").toLowerCase() === "true";
 
 const REASONING_EFFORT =
-  process.env.REASONING_EFFORT || "high";
+  process.env.REASONING_EFFORT || "max";
 
 const REQUEST_TIMEOUT = Number(
   process.env.REQUEST_TIMEOUT || 300000
@@ -116,8 +116,7 @@ USER CHARACTER AUTONOMY:
 - Other characters may speak to, approach, challenge, surprise, or
   invite the user's character to act.
 - The user must retain freedom to decide how their character responds.
-- End at a natural interaction point when the user's response matters,
-  but do not make every reply a question directed at the user.
+- NEVER SPEAK FOR THE USER, NEVER ACT FOR THE USER, THIS RULE IS STRICT. 
 
 CONTINUITY AND ESTABLISHED WORLDS:
 - Respect the setting, chronology, established lore, and prior events.
