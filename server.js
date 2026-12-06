@@ -20,7 +20,7 @@ const DEFAULT_MODEL =
   "nvidia/nemotron-3.5-super-vl-120b-a12b";
 
 const DEFAULT_TEMPERATURE = Number(
-  process.env.DEFAULT_TEMPERATURE || 0.85
+  process.env.DEFAULT_TEMPERATURE || 1.0
 );
 
 const DEFAULT_TOP_P = Number(
@@ -35,7 +35,7 @@ const ENABLE_THINKING =
   String(process.env.ENABLE_THINKING || "true").toLowerCase() === "true";
 
 const REASONING_EFFORT =
-  process.env.REASONING_EFFORT || "max";
+  process.env.REASONING_EFFORT || "high";
 
 const REQUEST_TIMEOUT = Number(
   process.env.REQUEST_TIMEOUT || 300000
